@@ -1,0 +1,127 @@
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Arial', sans-serif;
+    height: 100vh;
+    background: #fce4ec; /* Light pink */
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+  }
+  
+  /* Floating Outlined Hearts */
+  body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    background-image: 
+      url('https://images.app.goo.gl/MaeQaMXRhmkZw9Xm9'),
+      url('https://images.app.goo.gl/MaeQaMXRhmkZw9Xm9'),
+      url('https://images.app.goo.gl/MaeQaMXRhmkZw9Xm9'),
+      url('https://images.app.goo.gl/MaeQaMXRhmkZw9Xm9'),
+      url('https://images.app.goo.gl/MaeQaMXRhmkZw9Xm9');
+    background-size: 30px;
+    background-repeat: no-repeat;
+    animation: float-hearts 15s infinite linear;
+    background-position:
+      50% 50%, /* Center */
+      40% 70%, /* Bottom Left */
+      60% 30%, /* Top Right */
+      30% 80%, /* Far Left */
+      70% 20%; /* Far Right */
+    opacity: 0.7;
+  }
+  
+  @keyframes float-hearts {
+    0% {
+      transform: translateX(0);
+    }
+    25% {
+      transform: translateX(-20%);
+    }
+    50% {
+      transform: translateX(20%);
+    }
+    100% {
+      transform: translateX(0);
+    }
+  }
+  
+  /* Main Container */
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    z-index: 1;
+  }
+  
+  /* Game Box */
+  .game-box {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    position: relative;
+    z-index: 10;
+  }
+  
+  .game-box h1 {
+    font-size: 2rem;
+    color: #e91e63; /* Bright pink */
+    margin-bottom: 10px;
+  }
+  
+  .game-box p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .game-box input {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid #e91e63;
+    border-radius: 25px;
+    outline: none;
+    text-align: center;
+    font-size: 1rem;
+  }
+  
+  .game-box button {
+    padding: 10px 20px;
+    background: #e91e63;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s;
+  }
+  
+  .game-box button:hover {
+    background: #c2185b;
+  }
+  
+  #result-container {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    color: #d50000;
+    font-weight: bold;
+  }
+  
